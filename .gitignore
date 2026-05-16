@@ -28,3 +28,13 @@ conversations.db
 
 # OS
 .DS_Store
+
+# Rasa cache (inutile sur GitHub)
+.rasa/
+
+# Results (régénérables)
+results/
+results.zip
+
+# VS Code
+.vscode/
