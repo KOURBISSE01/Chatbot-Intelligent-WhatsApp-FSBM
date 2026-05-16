@@ -1,0 +1,118 @@
+version: "3.1"
+
+rules:
+
+  # ── Salutation ────────────────────────────────────────────────
+  - rule: Salutation
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # ── Emploi du temps ───────────────────────────────────────────
+  - rule: Emploi du temps
+    steps:
+      - intent: demander_emploi
+      - action: action_envoyer_emploi
+
+  - rule: Filiere donnee directement
+    steps:
+      - intent: donner_filiere
+      - action: action_envoyer_emploi
+
+  # ── Actualités ────────────────────────────────────────────────
+  - rule: Actualites
+    steps:
+      - intent: demander_actualites
+      - action: action_afficher_actualites
+
+  # ── Info filière → RAG ────────────────────────────────────────
+  - rule: Info filiere
+    steps:
+      - intent: info_filiere
+      - action: action_fallback_groq
+
+  # ── Départements → actions dédiées ───────────────────────────
+  - rule: Lister departements
+    steps:
+      - intent: list_departments
+      - action: action_lister_departements
+
+  - rule: Info departement
+    steps:
+      - intent: ask_department
+      - action: action_fallback_groq
+
+  - rule: Formations departement
+    steps:
+      - intent: list_department_formations
+      - action: action_formations_departement
+
+  - rule: Recherche formation
+    steps:
+      - intent: search_formation
+      - action: action_chercher_formation
+
+  # ── Contact ───────────────────────────────────────────────────
+  - rule: Contact
+    steps:
+      - intent: ask_contact
+      - action: utter_contact
+
+  # ── Fallback RAG ──────────────────────────────────────────────
+  - rule: Fallback RAG
+    steps:
+      - intent: nlu_fallback
+      - action: action_fallback_groq
+
+  # ── Formulaire demande document ───────────────────────────────
+  - rule: Demarrer formulaire demande
+    steps:
+      - intent: faire_demande
+      - action: formulaire_demande_document
+      - active_loop: formulaire_demande_document
+
+  - rule: Soumettre formulaire et envoyer email
+    condition:
+      - active_loop: formulaire_demande_document
+    steps:
+      - action: formulaire_demande_document
+      - active_loop: null
+      - slot_was_set:
+          - requested_slot: null
+      - action: action_envoyer_demande_email
+
+  # ── Annuler formulaire ────────────────────────────────────────
+  - rule: Annuler formulaire
+    condition:
+      - active_loop: formulaire_demande_document
+    steps:
+      - intent: annuler
+      - action: action_deactivate_loop
+      - active_loop: null
+      - action: utter_annuler
+  # ── Autres demandes d'information → actions dédiées ───────────────────────────
+  - rule: Répondre contact FSBM
+    steps:
+      - intent: demander_contact_fsbm
+      - action: action_info_contact_fsbm
+
+  - rule: Répondre scolarité
+    steps:
+      - intent: demander_info_scolarite
+      - action: action_info_scolarite
+
+  - rule: Répondre portails en ligne
+    steps:
+      - intent: demander_portails
+      - action: action_info_portails
+
+  - rule: Répondre admission
+    steps:
+      - intent: demander_admission
+      - action: action_info_admission
+
+  - rule: Répondre chiffres clés
+    steps:
+      - intent: demander_chiffres_fsbm
+      - action: action_chiffres_cles
+

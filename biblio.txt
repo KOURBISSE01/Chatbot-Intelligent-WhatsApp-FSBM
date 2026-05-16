@@ -1,0 +1,15 @@
+pip install rasa==3.6.20 rasa-sdk==3.6.2
+pip install flask twilio python-dotenv groq
+pip install requests beautifulsoup4 selenium
+pip install chromadb sentence-transformers
+pip install pdfplumber pdf2image
+
+
+
+rasa train
+rasa run actions --port 5055
+
+
+
+
+rasa run --enable-api --cors "*" --port 5005 --endpoints endpoints.yml

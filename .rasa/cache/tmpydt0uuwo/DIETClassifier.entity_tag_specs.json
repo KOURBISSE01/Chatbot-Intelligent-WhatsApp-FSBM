@@ -1,0 +1,44 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-chiffre_demande",
+      "2": "I-chiffre_demande",
+      "3": "L-chiffre_demande",
+      "4": "U-chiffre_demande",
+      "5": "B-departement",
+      "6": "I-departement",
+      "7": "L-departement",
+      "8": "U-departement",
+      "9": "B-filiere",
+      "10": "I-filiere",
+      "11": "L-filiere",
+      "12": "U-filiere",
+      "13": "B-formation_selectionnee",
+      "14": "I-formation_selectionnee",
+      "15": "L-formation_selectionnee",
+      "16": "U-formation_selectionnee",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-chiffre_demande": 1,
+      "I-chiffre_demande": 2,
+      "L-chiffre_demande": 3,
+      "U-chiffre_demande": 4,
+      "B-departement": 5,
+      "I-departement": 6,
+      "L-departement": 7,
+      "U-departement": 8,
+      "B-filiere": 9,
+      "I-filiere": 10,
+      "L-filiere": 11,
+      "U-filiere": 12,
+      "B-formation_selectionnee": 13,
+      "I-formation_selectionnee": 14,
+      "L-formation_selectionnee": 15,
+      "U-formation_selectionnee": 16,
+      "O": 0
+    },
+    "num_tags": 17
+  }
+]

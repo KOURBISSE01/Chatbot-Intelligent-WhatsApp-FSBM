@@ -1,0 +1,148 @@
+version: "3.1"
+
+intents:
+  - greet
+  - demander_emploi
+  - donner_filiere
+  - demander_actualites
+  - info_filiere
+  - faire_demande
+  - list_departments
+  - ask_department
+  - list_department_formations
+  - search_formation
+  - ask_contact
+  - affirm
+  - deny
+  - annuler
+  - nlu_fallback
+  - demander_contact_fsbm
+  - demander_info_scolarite
+  - demander_portails
+  - demander_admission
+  - demander_chiffres_fsbm
+  # - demander_info_fsbm  # Commenté pour laisser passer par RAG
+
+entities:
+  - filiere
+  - departement
+  - formation_selectionnee
+  - chiffre_demande
+
+slots:
+  filiere:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: filiere
+
+  type_document:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: formulaire_demande_document
+            requested_slot: type_document
+
+  nom_complet:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: formulaire_demande_document
+            requested_slot: nom_complet
+
+  code_apogee:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: formulaire_demande_document
+            requested_slot: code_apogee
+
+  departement:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: departement
+
+  formation_selectionnee:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: formation_selectionnee
+
+  chiffre_demande:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: chiffre_demande
+
+forms:
+  formulaire_demande_document:
+    required_slots:
+      - type_document
+      - nom_complet
+      - code_apogee
+
+responses:
+  utter_greet:
+    - text: "🎓 *Bienvenue au Bot FSBM !*\n\nJe peux vous aider pour :\n1️⃣ Emploi du temps\n2️⃣ Actualités\n3️⃣ Infos filières et départements\n4️⃣ Demande de documents\n\nTapez votre question !"
+
+  utter_demander_filiere:
+    - text: "📅 Pour quelle filière ?\n\nS2: PC1 PC2 PC3 | BG1 BG2 BG3 | MI1 | IA1\nS4: P4A C4A B4A G4A M4A I4A IA4A\nS6: P6A C6A B6A B6B B6C G6A M6A I6A EXC6"
+
+  utter_ask_filiere:
+    - text: "Pour quelle filière souhaitez-vous l'information ? (ex: PC2, BG1, EXC6...)"
+
+  utter_ask_type_document:
+    - text: "📄 Quel document souhaitez-vous demander ?\n\n1️⃣ Attestation d'inscription\n2️⃣ Relevé de notes\n3️⃣ Certificat de scolarité\n4️⃣ Convention de stage\n\nTapez le nom du document ou son numéro.\n_Tapez 'annuler' pour quitter_"
+
+  utter_ask_nom_complet:
+    - text: "👤 Quel est votre nom complet ?\n_Tapez 'annuler' pour quitter_"
+
+  utter_ask_code_apogee:
+    - text: "🔢 Quel est votre code APOGEE ?\n_Tapez 'annuler' pour quitter_"
+
+  utter_submit:
+    - text: "✅ Merci ! Je traite votre demande immédiatement."
+
+  utter_annuler:
+    - text: "❌ Demande annulée. Tapez votre question pour continuer."
+
+  utter_contact:
+    - text: "📞 *Contacts FSBM*\n\n📧 fsbm.contact@univh2c.ma\n📞 (+212) 6 61 44 24 27\n📍 Km 8, Route El Jadida, Casablanca\n🌐 www.fsbm.ma"
+
+actions:
+  - action_envoyer_emploi
+  - action_afficher_actualites
+  - action_fallback_groq
+  - action_envoyer_demande_email
+  - action_chercher_formation
+  - action_formations_departement
+  - action_lister_departements
+  - action_obtenir_pdf
+  - validate_formulaire_demande_document
+  - utter_greet
+  - utter_demander_filiere
+  - utter_ask_filiere
+  - utter_submit
+  - utter_contact
+  - utter_annuler
+  - action_info_contact_fsbm
+  - action_info_scolarite
+  - action_info_portails
+  - action_info_admission
+  - action_chiffres_cles
+  # - action_info_generale_fsbm  # Commenté pour laisser passer par RAG
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

@@ -1,0 +1,36 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-departement",
+      "2": "I-departement",
+      "3": "L-departement",
+      "4": "U-departement",
+      "5": "B-filiere",
+      "6": "I-filiere",
+      "7": "L-filiere",
+      "8": "U-filiere",
+      "9": "B-formation_selectionnee",
+      "10": "I-formation_selectionnee",
+      "11": "L-formation_selectionnee",
+      "12": "U-formation_selectionnee",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-departement": 1,
+      "I-departement": 2,
+      "L-departement": 3,
+      "U-departement": 4,
+      "B-filiere": 5,
+      "I-filiere": 6,
+      "L-filiere": 7,
+      "U-filiere": 8,
+      "B-formation_selectionnee": 9,
+      "I-formation_selectionnee": 10,
+      "L-formation_selectionnee": 11,
+      "U-formation_selectionnee": 12,
+      "O": 0
+    },
+    "num_tags": 13
+  }
+]

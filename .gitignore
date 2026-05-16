@@ -1,0 +1,30 @@
+# Clés API — NE JAMAIS UPLOADER
+.env
+
+# Modèles Rasa (trop lourds)
+models/
+
+# Base vectorielle (régénérable)
+rag/chroma_db/
+
+# Cache images
+static/images/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+rag/cron.log
+
+# PDFs téléchargés (régénérables)
+fiches_techniques_pdf/
+
+# Base de données
+conversations.db
+
+# OS
+.DS_Store

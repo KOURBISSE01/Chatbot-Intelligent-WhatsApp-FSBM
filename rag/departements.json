@@ -1,0 +1,225 @@
+{
+  "departements": [
+    {
+      "id": "dept_1",
+      "nom": "Biologie",
+      "chef": "Pr FARH Mohamed",
+      "email": "informatique@fsbm.ma",
+      "filieres": [
+        {
+          "titre": "Filière Gestion de l’Environnement et des Ressources Naturelles",
+          "type": "LICENCE",
+          "responsable": "Pr. NAHLI ABDELMOTTALIB",
+          "lien": "https://www.fsbm.ma/formation/12394e41-ea47-4dcd-8f70-c99f6baf24b2"
+        },
+        {
+          "titre": "Filière Biomédicales Appliquées",
+          "type": "LICENCE",
+          "responsable": "Pr. FARH MOHAMED",
+          "lien": "https://www.fsbm.ma/formation/8703ac2d-7250-4fba-943b-ef2879d07201"
+        },
+        {
+          "titre": "Filière Biotechnologie et Production Végétale",
+          "type": "LICENCE",
+          "responsable": "Pr. EL MOUKHTARI AHMED",
+          "lien": "https://www.fsbm.ma/formation/1b299657-784c-4900-a730-2832709c5017"
+        },
+        {
+          "titre": "Sciences de la Santé",
+          "type": "MASTER",
+          "responsable": "TAKI Hassan",
+          "lien": "https://www.fsbm.ma/formation/7920befe-e2ad-40d9-81f5-6bd2170dcab9"
+        },
+        {
+          "titre": "Biologie et Santé",
+          "type": "MASTER",
+          "responsable": "Pr. BOUSFIHA Amal",
+          "lien": "https://www.fsbm.ma/formation/986511ec-e4ce-47b4-9821-2c146c8eda5d"
+        },
+        {
+          "titre": "Biotechnologie et Qualité",
+          "type": "MASTER",
+          "responsable": "Pr. ECH CHERIF EL KETTANI Mohammed Anass",
+          "lien": "https://www.fsbm.ma/formation/7701d1f7-2e1c-4c22-8591-eedb28766b23"
+        },
+        {
+          "titre": "Gestion de l’Environnement et Développement Durable",
+          "type": "MASTER",
+          "responsable": "Pr. EL HAJJOUJI Houda",
+          "lien": "https://www.fsbm.ma/formation/7bbaff60-972e-4af4-adea-dcf941e8e0c7"
+        }
+      ],
+      "scraped_at": "2026-05-08T23:15:10.296743"
+    },
+    {
+      "id": "dept_2",
+      "nom": "Chimie",
+      "chef": "Pr EL KOUALI Mhammed",
+      "email": "",
+      "filieres": [
+        {
+          "titre": "Filière Génie des Matériaux",
+          "type": "LICENCE",
+          "responsable": "Pr. MEHDAOUI BOUBKER",
+          "lien": "https://www.fsbm.ma/formation/c109566a-75d6-43f6-b70f-7b2a474d9445"
+        },
+        {
+          "titre": "Filière PROCEDES ANALYTIQUES ET INDUSTRIELS",
+          "type": "LICENCE",
+          "responsable": "Pr. BENNANI LAILA",
+          "lien": "https://www.fsbm.ma/formation/507bccf1-baca-4796-b452-35332bd3afb7"
+        },
+        {
+          "titre": "Instrumentation, Procédés, Analyse et Qualité",
+          "type": "MASTER",
+          "responsable": "Pr. MOUMOU MOHAMED",
+          "lien": "https://www.fsbm.ma/formation/b619d0b6-0ecd-47dd-b3e1-07b55d6b86c6"
+        },
+        {
+          "titre": "Génie des Matériaux et Energie",
+          "type": "MASTER",
+          "responsable": "Pr. SADIK CHAOUKI",
+          "lien": "https://www.fsbm.ma/formation/7f22e468-3f96-4eb4-95bb-557485f01d53"
+        }
+      ],
+      "scraped_at": "2026-05-08T23:15:12.137027"
+    },
+    {
+      "id": "dept_3",
+      "nom": "Géologie",
+      "chef": "Pr.MOUFLIH MUSTAPHA",
+      "email": "",
+      "filieres": [
+        {
+          "titre": "Filière Géosciences & Géoressources",
+          "type": "LICENCE",
+          "responsable": "Pr. OUKASSOU MOSTAFA",
+          "lien": "https://www.fsbm.ma/formation/f58088e4-b63f-4d24-9318-4d6a9ef382ec"
+        },
+        {
+          "titre": "Géomatique Appliquée aux Géosciences et à l’Environnement",
+          "type": "MASTER",
+          "responsable": "Pr. MAIMOUNI Soufiane",
+          "lien": "https://www.fsbm.ma/formation/aaf73e6c-dcb8-4f58-b484-32274a82d844"
+        },
+        {
+          "titre": "Géologie Applique à la Prospection des Ressources Naturelles",
+          "type": "MASTER",
+          "responsable": "Pr. ALIKOUSS Saida",
+          "lien": "https://www.fsbm.ma/formation/7b6500e4-3347-4632-b19d-32d8b7d45ed5"
+        }
+      ],
+      "scraped_at": "2026-05-08T23:15:13.885896"
+    },
+    {
+      "id": "dept_4",
+      "nom": "Mathématiques et informatique",
+      "chef": "Pr ADNAOUI Khalid",
+      "email": "",
+      "filieres": [
+        {
+          "titre": "Filière Statistiques",
+          "type": "LICENCE",
+          "responsable": "Pr. FERJOUCHA HANANE",
+          "lien": "https://www.fsbm.ma/formation/37e8099b-fc4a-456e-953c-78b503bd3124"
+        },
+        {
+          "titre": "Filière Analyse Mathématique",
+          "type": "LICENCE",
+          "responsable": "Pr. BOUZKOURA KHADIJA",
+          "lien": "https://www.fsbm.ma/formation/2a355c1f-212f-42dd-977f-d3f02111f0a6"
+        },
+        {
+          "titre": "Filière Cybersécurité et Administration des Systèmes et Réseaux",
+          "type": "LICENCE",
+          "responsable": "Pr. OUAHABI SARA",
+          "lien": "https://www.fsbm.ma/formation/f98bb87b-9754-427f-803b-c65f0059759d"
+        },
+        {
+          "titre": "Filière Développement FULL STACK",
+          "type": "LICENCE",
+          "responsable": "Pr. Mohssine Bentaib",
+          "lien": "https://www.fsbm.ma/formation/4e5f1a05-cc4f-4fbd-9b6a-b574f2f118d4"
+        },
+        {
+          "titre": "Filière Administration Réseaux et Systèmes",
+          "type": "LICENCE",
+          "responsable": "Pr. ACHTAICH KHADIJA",
+          "lien": "https://www.fsbm.ma/formation/c1b75ff0-a488-4373-939c-cb53f0efd749"
+        },
+        {
+          "titre": "Filière Développement Informatique",
+          "type": "LICENCE",
+          "responsable": "Pr. SAEL NAWAL",
+          "lien": "https://www.fsbm.ma/formation/8f6f9e48-0e1d-4415-941c-dc85eb4bf20c"
+        },
+        {
+          "titre": "Data Sciences et Big Data",
+          "type": "MASTER",
+          "responsable": "Pr. BELANGOUR Abdessamad",
+          "lien": "https://www.fsbm.ma/formation/8af8f4eb-4ff8-4bd4-94ad-00957a48c29a"
+        }
+      ],
+      "scraped_at": "2026-05-08T23:15:15.599727"
+    },
+    {
+      "id": "dept_5",
+      "nom": "Physiques",
+      "chef": "Pr MAZROUI M’hammed",
+      "email": "",
+      "filieres": [
+        {
+          "titre": "Filière Physique Appliquée",
+          "type": "LICENCE",
+          "responsable": "Pr. SAID TAOUFIK",
+          "lien": "https://www.fsbm.ma/formation/00e26951-d57a-4ac0-92c9-913a3c6a0012"
+        },
+        {
+          "titre": "Filière Electronique, Systèmes embarqués & Télécommunication",
+          "type": "LICENCE",
+          "responsable": "Pr. EL BAKALI KASSIMI AZIZA",
+          "lien": "https://www.fsbm.ma/formation/ab4f4fa5-d7d4-4126-a8b5-59ee1331ddc8"
+        },
+        {
+          "titre": "Filière Mécanique Énergétique",
+          "type": "LICENCE",
+          "responsable": "Pr. MOURABIT M BARKA",
+          "lien": "https://www.fsbm.ma/formation/4e1a7c90-9b59-403a-8a90-9c40350b55e7"
+        },
+        {
+          "titre": "Filière Physique & Ingénierie des Matériaux (PIM)",
+          "type": "LICENCE",
+          "responsable": "Pr. ABDERRAFI KAMAL",
+          "lien": "https://www.fsbm.ma/formation/343c8547-2673-4710-b724-85ddcce47293"
+        },
+        {
+          "titre": "Traitement de l’Information",
+          "type": "MASTER",
+          "responsable": "Pr. ATOUF Issam",
+          "lien": "https://www.fsbm.ma/formation/02320527-6231-40a7-a96a-c7b0e66576ce"
+        },
+        {
+          "titre": "Matériaux Intelligents et Systèmes Energétiques",
+          "type": "MASTER",
+          "responsable": "Pr. EDDIAI Adil",
+          "lien": "https://www.fsbm.ma/formation/78c29be2-ea63-4e1d-95ba-17da6bad441c"
+        },
+        {
+          "titre": "Sciences Mécaniques",
+          "type": "MASTER",
+          "responsable": "Pr. HAMDAOUI Abdellah",
+          "lien": "https://www.fsbm.ma/formation/8af49101-ba80-4dfb-8b36-7b0efb65e869"
+        }
+      ],
+      "scraped_at": "2026-05-08T23:15:17.435116"
+    },
+    {
+      "id": "dept_6",
+      "nom": "Sciences de la communication et Humanités",
+      "chef": "PR. Nadia CHAFIQ",
+      "email": "",
+      "filieres": [],
+      "scraped_at": "2026-05-08T23:15:19.184809"
+    }
+  ]
+}

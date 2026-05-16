@@ -1,0 +1,498 @@
+version: "3.1"
+
+nlu:
+
+# ══════════════════════════════════════════════════════════════════
+# SALUTATION
+# ══════════════════════════════════════════════════════════════════
+- intent: greet
+  examples: |
+    - bonjour
+    - salut
+    - hello
+    - bonsoir
+    - hi
+    - salam
+    - bjr
+    - bsr
+    - bonne journée
+    - bonne soirée
+    - hey
+    - coucou
+
+# ══════════════════════════════════════════════════════════════════
+# EMPLOI DU TEMPS
+# ══════════════════════════════════════════════════════════════════
+- intent: demander_emploi
+  examples: |
+    - emploi du temps
+    - edt
+    - horaire
+    - je veux mon emploi du temps
+    - donne moi l'emploi du temps
+    - je veux l'edt
+    - planning de cours
+    - emploi du temps de [PC1](filiere)
+    - edt de [PC2](filiere)
+    - horaire [BG1](filiere)
+    - emploi [BG2](filiere)
+    - edt [BG3](filiere)
+    - emploi du temps [PC3](filiere)
+    - horaire [MI1](filiere)
+    - edt [IA1](filiere)
+    - emploi du temps [P4A](filiere)
+    - edt [C4A](filiere)
+    - horaire [B4A](filiere)
+    - emploi [G4A](filiere)
+    - edt [M4A](filiere)
+    - horaire [I4A](filiere)
+    - emploi du temps [IA4A](filiere)
+    - edt [P6A](filiere)
+    - horaire [C6A](filiere)
+    - emploi [B6A](filiere)
+    - edt [B6B](filiere)
+    - horaire [B6C](filiere)
+    - emploi du temps [G6A](filiere)
+    - edt [M6A](filiere)
+    - horaire [I6A](filiere)
+    - emploi du temps [EXC6](filiere)
+    - je veux l'emploi de [PC1](filiere)
+    - donne moi l'edt [BG1](filiere)
+    - l'horaire de [EXC6](filiere)
+    - planning [PC2](filiere)
+    - je cherche mon emploi du temps
+    - affiche moi l'edt
+    - mon planning de cours
+    - schedule [PC1](filiere)
+
+# ══════════════════════════════════════════════════════════════════
+# DONNER FILIERE
+# ══════════════════════════════════════════════════════════════════
+- intent: donner_filiere
+  examples: |
+    - PC1
+    - PC2
+    - PC3
+    - BG1
+    - BG2
+    - BG3
+    - MI1
+    - IA1
+    - P4A
+    - C4A
+    - B4A
+    - G4A
+    - M4A
+    - I4A
+    - IA4A
+    - P6A
+    - C6A
+    - B6A
+    - B6B
+    - B6C
+    - G6A
+    - M6A
+    - I6A
+    - EXC6
+    - je suis en [PC2](filiere)
+    - ma filiere est [BG1](filiere)
+    - section [EXC6](filiere)
+    - [PC1](filiere)
+    - [BG3](filiere)
+    - [EXC6](filiere)
+    - [IA4A](filiere)
+
+# ══════════════════════════════════════════════════════════════════
+# ACTUALITES
+# ══════════════════════════════════════════════════════════════════
+- intent: demander_actualites
+  examples: |
+    - actualités
+    - les news
+    - quoi de neuf
+    - dernières nouvelles
+    - événements
+    - news fsbm
+    - actualités faculté
+    - informations récentes
+    - nouveautés
+    - annonces récentes
+    - y a quoi comme événement
+    - informations importantes
+    - dernières actus
+    - donne moi 3 actualités
+    - donne moi 5 actualités
+    - donne moi 10 actualités
+    - montre les dernières nouvelles
+    - actualités récentes fsbm
+    - résultats des examens
+    - inscriptions ouvertes
+    - événements récents
+    - annonces fsbm
+    - quoi de nouveau à la fsbm
+
+# ══════════════════════════════════════════════════════════════════
+# INFO FILIERE (emploi du temps / codes)
+# ══════════════════════════════════════════════════════════════════
+- intent: info_filiere
+  examples: |
+    - c'est quoi [PC1](filiere)
+    - présente [BG1](filiere)
+    - débouchés de [EXC6](filiere)
+    - informations sur [PC2](filiere)
+    - que fait-on en [MI1](filiere)
+    - matières de [P4A](filiere)
+    - programme de [C4A](filiere)
+    - décris [BG3](filiere)
+    - parle moi de [IA4A](filiere)
+    - que contient [PC3](filiere)
+    - objectifs de [M4A](filiere)
+    - c'est quoi la filière [EXC6](filiere)
+    - description de [I6A](filiere)
+
+# ══════════════════════════════════════════════════════════════════
+# DEMANDE ADMINISTRATIVE
+# ══════════════════════════════════════════════════════════════════
+- intent: faire_demande
+  examples: |
+    - je veux une attestation
+    - attestation d'inscription
+    - relevé de notes
+    - je veux un relevé de notes
+    - j'ai besoin d'un document
+    - document administratif
+    - demande de diplôme
+    - certificat de scolarité
+    - je veux un certificat
+    - je veux faire une demande
+    - demande administrative
+    - comment avoir mon attestation
+    - obtenir un document officiel
+    - je veux une convention de stage
+    - convention de stage
+    - je veux une attestation de réussite
+    - attestation de présence
+    - je veux mon relevé
+    - document pour visa
+    - attestation pour bourse
+    - j'ai besoin d'un certificat d'inscription
+    - demande de document à la scolarité
+
+# ══════════════════════════════════════════════════════════════════
+# DEPARTEMENTS — LISTE
+# ══════════════════════════════════════════════════════════════════
+- intent: list_departments
+  examples: |
+    - liste des départements
+    - quels sont les départements
+    - tous les départements
+    - donne moi les départements
+    - départements fsbm
+    - quels départements existent
+    - qu'est ce qu'on peut étudier à la fsbm
+    - quelles sont les options
+    - les départements de la fsbm
+    - montre moi les départements
+    - combien de départements
+    - affiche les départements
+
+# ══════════════════════════════════════════════════════════════════
+# DEPARTEMENTS — INFO + CHEF + EMAIL + CONTACT
+# ══════════════════════════════════════════════════════════════════
+- intent: ask_department
+  examples: |
+    - département [informatique](departement)
+    - département [biologie](departement)
+    - département [chimie](departement)
+    - département [physique](departement)
+    - département [géologie](departement)
+    - que propose le département [chimie](departement)
+    - informations sur le département [informatique](departement)
+    - parle moi du département [biologie](departement)
+    - c'est quoi le département [physique](departement)
+    - qui est le chef du département [chimie](departement)
+    - qui est le chef du département [biologie](departement)
+    - qui est le chef du département [physique](departement)
+    - qui est le chef du département [informatique](departement)
+    - qui est le chef du département [géologie](departement)
+    - chef du département [chimie](departement)
+    - chef du département [biologie](departement)
+    - chef du département [physique](departement)
+    - chef du département [informatique](departement)
+    - responsable du département [informatique](departement)
+    - responsable du département [biologie](departement)
+    - directeur du département [physique](departement)
+    - email du département [chimie](departement)
+    - email du département [biologie](departement)
+    - email du département [physique](departement)
+    - email du département [informatique](departement)
+    - contact du département [informatique](departement)
+    - contact du département [chimie](departement)
+    - contact département [mathématiques](departement)
+    - contact département [biologie](departement)
+    - coordonnées département [géologie](departement)
+    - coordonnées département [chimie](departement)
+    - qui dirige le département [biologie](departement)
+    - qui dirige le département [informatique](departement)
+    - présente le département [géologie](departement)
+    - décris le département [chimie](departement)
+    - infos département [physique](departement)
+
+# ══════════════════════════════════════════════════════════════════
+# FORMATIONS PAR DEPARTEMENT
+# ══════════════════════════════════════════════════════════════════
+- intent: list_department_formations
+  examples: |
+    - formations du département [biologie](departement)
+    - quelles filières en [informatique](departement)
+    - masters en [chimie](departement)
+    - licences en [géologie](departement)
+    - formations en [physique](departement)
+    - filières du département [biologie](departement)
+    - formations disponibles en [biologie](departement)
+    - quelles formations en [informatique](departement)
+    - formations [chimie](departement)
+    - filières [physique](departement)
+    - masters [biologie](departement)
+    - licences [informatique](departement)
+    - filières en [informatique](departement)
+    - filières en [biologie](departement)
+    - filières en [chimie](departement)
+    - filières en [géologie](departement)
+    - filières en [physique](departement)
+    - filières en [mathématiques](departement)
+    - formations en [chimie](departement)
+    - formations en [biologie](departement)
+    - formations en [informatique](departement)
+    - formations en [géologie](departement)
+    - formations en [mathématiques](departement)
+    - masters disponibles en [biologie](departement)
+    - licences disponibles en [physique](departement)
+    - que peut on étudier en [chimie](departement)
+    - spécialités en [informatique](departement)
+    - parcours en [biologie](departement)
+    - études en [géologie](departement)
+    - programme [chimie](departement)
+
+# ══════════════════════════════════════════════════════════════════
+# RECHERCHE FORMATION SPECIFIQUE
+# ══════════════════════════════════════════════════════════════════
+- intent: search_formation
+  examples: |
+    - [biologie et santé](formation_selectionnee)
+    - [biotechnologie](formation_selectionnee)
+    - [génie des matériaux](formation_selectionnee)
+    - [physique appliquée](formation_selectionnee)
+    - [sciences de la santé](formation_selectionnee)
+    - [informatique appliquée](formation_selectionnee)
+    - [géologie appliquée](formation_selectionnee)
+    - [microbiologie](formation_selectionnee)
+    - [data science](formation_selectionnee)
+    - [intelligence artificielle](formation_selectionnee)
+    - [génie logiciel](formation_selectionnee)
+    - [biotechnologie et qualité](formation_selectionnee)
+    - [gestion de l'environnement](formation_selectionnee)
+    - [procédés analytiques](formation_selectionnee)
+    - [mécanique énergétique](formation_selectionnee)
+    - licence [informatique](formation_selectionnee)
+    - master [chimie](formation_selectionnee)
+    - formation en [biologie](formation_selectionnee)
+    - licence [biologie](formation_selectionnee)
+    - master [informatique](formation_selectionnee)
+    - master [biologie](formation_selectionnee)
+    - licence [physique](formation_selectionnee)
+    - master [physique](formation_selectionnee)
+    - licence [géologie](formation_selectionnee)
+    - je cherche une formation en [informatique](formation_selectionnee)
+    - je veux étudier [chimie](formation_selectionnee)
+    - je veux faire [biologie](formation_selectionnee)
+    - fiche de [biotechnologie](formation_selectionnee)
+    - détails sur [physique appliquée](formation_selectionnee)
+    - infos sur [biologie et santé](formation_selectionnee)
+    - parle moi de [génie des matériaux](formation_selectionnee)
+    - c'est quoi [biologie et santé](formation_selectionnee)
+    - c'est quoi [biotechnologie et qualité](formation_selectionnee)
+    - présente [sciences de la santé](formation_selectionnee)
+    - [Filière Statistiques](formation_selectionnee)
+    - [Filière Analyse Mathématique](formation_selectionnee)
+    - [Filière Cybersécurité et Administration des Systèmes et Réseaux](formation_selectionnee)
+    - [Filière Développement FULL STACK](formation_selectionnee)
+    - [Filière Administration Réseaux et Systèmes](formation_selectionnee)
+    - [Filière Développement Informatique](formation_selectionnee)
+    - [Filière Physique Appliquée](formation_selectionnee)
+    - [Filière Biomédicales Appliquées](formation_selectionnee)
+    - [Filière Biotechnologie et Production Végétale](formation_selectionnee)
+    - [Filière Géosciences et Géoressources](formation_selectionnee)
+    - [Filière Géomatique Appliquée](formation_selectionnee)
+    - [Filière Géologie Appliquée](formation_selectionnee)
+    - [Filière Gestion de l'Environnement](formation_selectionnee)
+    - [Data Sciences et Big Data](formation_selectionnee)
+    - [Sciences de la Santé](formation_selectionnee)
+    - [Biologie et Santé](formation_selectionnee)
+    - [Biotechnologie et Qualité](formation_selectionnee)
+    - fiche [Filière Développement Informatique](formation_selectionnee)
+    - pdf [Filière Physique Appliquée](formation_selectionnee)
+    - détails [Filière Statistiques](formation_selectionnee)
+    - je veux la fiche de [Filière Cybersécurité](formation_selectionnee)
+    - infos sur [Filière Développement Informatique](formation_selectionnee)
+    - parle moi de [Filière Statistiques](formation_selectionnee)
+    - c'est quoi [Filière Analyse Mathématique](formation_selectionnee)
+    - présente [Data Sciences et Big Data](formation_selectionnee)
+
+# ══════════════════════════════════════════════════════════════════
+# CONTACT FSBM GENERAL
+# ══════════════════════════════════════════════════════════════════
+
+- intent: demander_contact_fsbm
+  examples: |
+    - contact FSBM
+    - téléphone de la faculté
+    - email de la FSBM
+    - adresse faculté
+    - horaires d'ouverture
+    - comment contacter la FSBM
+    - numéro de téléphone FSBM
+    - coordonnées faculté
+    - comment joindre la faculté
+    - c'est quoi l'email de la FSBM
+
+- intent: demander_info_scolarite
+  examples: |
+    - contact scolarité
+    - email scolarité
+    - horaires scolarité
+    - comment obtenir une attestation
+    - documents administratifs
+    - service scolarité
+    - où est la scolarité
+    - je veux un relevé de notes
+    - comment avoir un diplôme
+    - documents disponibles à la scolarité
+    - bureau scolarité
+
+- intent: demander_portails
+  examples: |
+    - portail notes
+    - voir mes notes
+    - comment consulter mes notes
+    - e-learning
+    - espace étudiant
+    - lien plateforme
+    - accéder à mes résultats
+    - portail étudiant
+    - où voir mes notes en ligne
+    - plateforme d'enseignement en ligne
+
+- intent: demander_admission
+  examples: |
+    - comment s'inscrire à la FSBM
+    - conditions d'admission
+    - comment intégrer la faculté
+    - s'inscrire en master
+    - accès en licence
+    - inscription doctorat
+    - comment entrer à la FSBM
+    - prérequis pour s'inscrire
+    - bac requis pour la licence
+    - conditions pour le master
+
+- intent: demander_chiffres_fsbm
+  examples: |
+    - combien d'étudiants à la FSBM
+    - statistiques faculté
+    - chiffres clés FSBM
+    - nombre de filières
+    - taille de la faculté
+    - combien de professeurs
+    - infos statistiques FSBM
+    - chiffres importants de la faculté
+    - nombre d'inscrits
+
+- intent: demander_chiffres_fsbm
+  examples: |
+    - chiffres clés
+    - statistiques FSBM
+    - donne moi les chiffres
+    - combien d'[étudiants](chiffre_demande) à la FSBM
+    - nombre d'[étudiants](chiffre_demande)
+    - nombre d'[élèves](chiffre_demande)
+    - combien y a-t-il d'[étudiants](chiffre_demande)
+    - combien de [filières](chiffre_demande)
+    - nombre de [filières](chiffre_demande)
+    - combien de [formations](chiffre_demande)
+    - nombre de [programmes](chiffre_demande)
+    - combien de [profs](chiffre_demande)
+    - nombre d'[enseignants](chiffre_demande)
+    - combien d'[enseignants-chercheurs](chiffre_demande)
+    - nombre de [professeurs](chiffre_demande)
+    - combien de [laboratoires](chiffre_demande)
+    - nombre de [labos](chiffre_demande)
+    - combien de [centres de recherche](chiffre_demande)
+    - quel âge a la FSBM
+    - [années d'existence](chiffre_demande)
+    - depuis quand existe la FSBM
+    - ancienneté de la faculté
+
+- intent: demander_chiffres_fsbm
+  examples: |
+    - combien d'étudiants à la FSBM
+    - nombre d'[étudiants](chiffre_demande) à la fsbm
+    - combien y a-t-il d'[étudiants](chiffre_demande)
+    - quel est le nombre d'[étudiants](chiffre_demande)
+    - combien de [filières](chiffre_demande)
+    - nombre de [filières](chiffre_demande) proposées
+    - combien de [formations](chiffre_demande)
+    - nombre de [profs](chiffre_demande)
+    - combien d'[enseignants](chiffre_demande)
+    - nombre de [laboratoires](chiffre_demande)
+    - combien de [labos](chiffre_demande)
+    - quel âge a la FSBM
+    - [années d'existence](chiffre_demande)
+    - depuis quand existe la FSBM
+    - chiffres clés
+    - statistiques FSBM
+    - donne moi les chiffres
+
+# ══════════════════════════════════════════════════════════════════
+# AFFIRM / DENY
+# ══════════════════════════════════════════════════════════════════
+- intent: affirm
+  examples: |
+    - oui
+    - ok
+    - d'accord
+    - exact
+    - bien sûr
+    - parfait
+    - oui c'est ça
+    - correct
+    - yes
+    - ouais
+
+- intent: deny
+  examples: |
+    - non
+    - nope
+    - pas vraiment
+    - pas du tout
+    - ce n'est pas ça
+    - autre chose
+    - non merci
+    - no
+- intent: annuler
+  examples: |
+    - annuler
+    - cancel
+    - stop
+    - quitter
+    - abandonner
+    - laisser tomber
+    - je veux pas
+    - arrêter
+    - sortir
+    - quitter le formulaire
+    - annuler la demande
+    - je veux annuler
+    - oublie ça
+    - non je veux pas
+    - pas maintenant

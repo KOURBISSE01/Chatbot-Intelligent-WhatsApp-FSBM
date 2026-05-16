@@ -1,0 +1,44 @@
+{
+  "faculte": {
+    "nom_complet": "Faculté des Sciences Ben M'Sick",
+    "sigle": "FSBM",
+    "universite": "Université Hassan II de Casablanca",
+    "adresse": "Boulevard Driss El Harti, Ben M'sik, Casablanca, Maroc",
+    "telephone": "(+212) 6 61 44 24 27",
+    "email": "fsbm.contact@univh2c.ma",
+    "site_web": "https://www.fsbm.ma",
+    "horaires": "Lundi – Samedi : 8h30 – 17h00",
+    "facebook": "https://www.facebook.com/UH2M.FSBM",
+    "twitter": "https://x.com/uh2c_fsbm",
+    "linkedin": "https://www.linkedin.com/showcase/fsbmunivh2c/"
+  },
+  "scolarite": {
+    "email": "scolarite@fsbm.ma",
+    "horaires": "Lundi – Jeudi : 9h00 – 15h00",
+    "documents": [
+      "Attestation d'inscription",
+      "Relevé de notes",
+      "Attestation de réussite",
+      "Diplôme",
+      "Equivalence",
+      "Transfert de dossier"
+    ]
+  },
+  "portails": {
+    "notes": "https://entv26.univh2c.ma/dossierPedago/",
+    "elearning": "https://ent.univh2c.ma/uPortal/f/welcome/normal/render.uP",
+    "site_officiel": "https://www.fsbm.ma"
+  },
+  "admission": {
+    "licence": "Baccalauréat scientifique (SVT, PC, SM, TMG...)",
+    "master": "Licence dans le domaine + dossier de candidature",
+    "doctorat": "Master recherche + projet de thèse"
+  },
+  "chiffres_cles": {
+    "Etudiants inscrits": "8000+",
+    "Filières proposées": "40+",
+    "Enseignants-chercheurs": "200+",
+    "Laboratoires de recherche": "12",
+    "Années d'existence": "50+"
+  }
+}
