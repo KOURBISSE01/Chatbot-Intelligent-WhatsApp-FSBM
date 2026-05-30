@@ -19,6 +19,9 @@ nlu:
     - bonne soirée
     - hey
     - coucou
+    - bonne nuit
+    - yo
+    - wesh
 
 # ══════════════════════════════════════════════════════════════════
 # EMPLOI DU TEMPS
@@ -64,6 +67,8 @@ nlu:
     - affiche moi l'edt
     - mon planning de cours
     - schedule [PC1](filiere)
+    - timing des cours
+    - mes cours cette semaine
 
 # ══════════════════════════════════════════════════════════════════
 # DONNER FILIERE
@@ -101,6 +106,8 @@ nlu:
     - [BG3](filiere)
     - [EXC6](filiere)
     - [IA4A](filiere)
+    - je fais [PC2](filiere)
+    - mon groupe est [BG1](filiere)
 
 # ══════════════════════════════════════════════════════════════════
 # ACTUALITES
@@ -130,9 +137,12 @@ nlu:
     - événements récents
     - annonces fsbm
     - quoi de nouveau à la fsbm
+    - quoi de neuf à la fsbm
+    - dernières infos fsbm
+    - nouveautés fsbm
 
 # ══════════════════════════════════════════════════════════════════
-# INFO FILIERE (emploi du temps / codes)
+# INFO FILIERE
 # ══════════════════════════════════════════════════════════════════
 - intent: info_filiere
   examples: |
@@ -149,6 +159,14 @@ nlu:
     - objectifs de [M4A](filiere)
     - c'est quoi la filière [EXC6](filiere)
     - description de [I6A](filiere)
+    - explique moi [PC2](filiere)
+    - quels sont les modules de [BG1](filiere)
+    - programme détaillé de [EXC6](filiere)
+    - matières enseignées en [PC1](filiere)
+    - conditions d'accès aux filières
+    - différence entre les filières
+    - quelles filières pour le semestre 6
+    - que faire avec une licence physique
 
 # ══════════════════════════════════════════════════════════════════
 # DEMANDE ADMINISTRATIVE
@@ -156,17 +174,13 @@ nlu:
 - intent: faire_demande
   examples: |
     - je veux une attestation
-    - attestation d'inscription
-    - relevé de notes
     - je veux un relevé de notes
     - j'ai besoin d'un document
     - document administratif
     - demande de diplôme
-    - certificat de scolarité
     - je veux un certificat
     - je veux faire une demande
     - demande administrative
-    - comment avoir mon attestation
     - obtenir un document officiel
     - je veux une convention de stage
     - convention de stage
@@ -176,7 +190,8 @@ nlu:
     - document pour visa
     - attestation pour bourse
     - j'ai besoin d'un certificat d'inscription
-    - demande de document à la scolarité
+    - faire une demande de document
+    - soumettre une demande
 
 # ══════════════════════════════════════════════════════════════════
 # DEPARTEMENTS — LISTE
@@ -189,15 +204,15 @@ nlu:
     - donne moi les départements
     - départements fsbm
     - quels départements existent
-    - qu'est ce qu'on peut étudier à la fsbm
     - quelles sont les options
     - les départements de la fsbm
     - montre moi les départements
-    - combien de départements
     - affiche les départements
+    - les sections de la fsbm
+    - domaines d'études fsbm
 
 # ══════════════════════════════════════════════════════════════════
-# DEPARTEMENTS — INFO + CHEF + EMAIL + CONTACT
+# DEPARTEMENTS — INFO
 # ══════════════════════════════════════════════════════════════════
 - intent: ask_department
   examples: |
@@ -251,8 +266,6 @@ nlu:
     - filières du département [biologie](departement)
     - formations disponibles en [biologie](departement)
     - quelles formations en [informatique](departement)
-    - formations [chimie](departement)
-    - filières [physique](departement)
     - masters [biologie](departement)
     - licences [informatique](departement)
     - filières en [informatique](departement)
@@ -261,14 +274,8 @@ nlu:
     - filières en [géologie](departement)
     - filières en [physique](departement)
     - filières en [mathématiques](departement)
-    - formations en [chimie](departement)
-    - formations en [biologie](departement)
-    - formations en [informatique](departement)
-    - formations en [géologie](departement)
-    - formations en [mathématiques](departement)
     - masters disponibles en [biologie](departement)
     - licences disponibles en [physique](departement)
-    - que peut on étudier en [chimie](departement)
     - spécialités en [informatique](departement)
     - parcours en [biologie](departement)
     - études en [géologie](departement)
@@ -342,7 +349,6 @@ nlu:
 # ══════════════════════════════════════════════════════════════════
 # CONTACT FSBM GENERAL
 # ══════════════════════════════════════════════════════════════════
-
 - intent: demander_contact_fsbm
   examples: |
     - contact FSBM
@@ -355,64 +361,75 @@ nlu:
     - coordonnées faculté
     - comment joindre la faculté
     - c'est quoi l'email de la FSBM
+    - réseaux sociaux fsbm
+    - administration fsbm téléphone
+    - comment écrire à la fsbm
+    - site web fsbm
+    - facebook fsbm
 
+# ══════════════════════════════════════════════════════════════════
+# INFO SCOLARITE
+# ══════════════════════════════════════════════════════════════════
 - intent: demander_info_scolarite
   examples: |
     - contact scolarité
     - email scolarité
     - horaires scolarité
-    - comment obtenir une attestation
     - documents administratifs
     - service scolarité
     - où est la scolarité
-    - je veux un relevé de notes
     - comment avoir un diplôme
     - documents disponibles à la scolarité
     - bureau scolarité
+    - quels documents pour s'inscrire
+    - où est le secrétariat pédagogique
+    - changement de filière procédure
+    - inscription première année fsbm comment faire
 
+# ══════════════════════════════════════════════════════════════════
+# PORTAILS EN LIGNE
+# ══════════════════════════════════════════════════════════════════
 - intent: demander_portails
   examples: |
     - portail notes
     - voir mes notes
     - comment consulter mes notes
-    - e-learning
     - espace étudiant
     - lien plateforme
     - accéder à mes résultats
     - portail étudiant
     - où voir mes notes en ligne
     - plateforme d'enseignement en ligne
+    - e-learning fsbm
+    - plateforme cours en ligne
+    - moodle fsbm
 
+# ══════════════════════════════════════════════════════════════════
+# ADMISSION
+# ══════════════════════════════════════════════════════════════════
 - intent: demander_admission
   examples: |
-    - comment s'inscrire à la FSBM
     - conditions d'admission
-    - comment intégrer la faculté
-    - s'inscrire en master
-    - accès en licence
-    - inscription doctorat
-    - comment entrer à la FSBM
     - prérequis pour s'inscrire
     - bac requis pour la licence
     - conditions pour le master
+    - inscription doctorat fsbm
+    - comment postuler à la fsbm
+    - dossier d'inscription fsbm
+    - procédure d'admission
+    - comment rejoindre la fsbm
+    - accès première année
 
+# ══════════════════════════════════════════════════════════════════
+# CHIFFRES FSBM
+# ══════════════════════════════════════════════════════════════════
 - intent: demander_chiffres_fsbm
   examples: |
-    - combien d'étudiants à la FSBM
     - statistiques faculté
     - chiffres clés FSBM
-    - nombre de filières
-    - taille de la faculté
-    - combien de professeurs
     - infos statistiques FSBM
     - chiffres importants de la faculté
     - nombre d'inscrits
-
-- intent: demander_chiffres_fsbm
-  examples: |
-    - chiffres clés
-    - statistiques FSBM
-    - donne moi les chiffres
     - combien d'[étudiants](chiffre_demande) à la FSBM
     - nombre d'[étudiants](chiffre_demande)
     - nombre d'[élèves](chiffre_demande)
@@ -429,32 +446,14 @@ nlu:
     - nombre de [labos](chiffre_demande)
     - combien de [centres de recherche](chiffre_demande)
     - quel âge a la FSBM
-    - [années d'existence](chiffre_demande)
+    - années d'existence fsbm
     - depuis quand existe la FSBM
     - ancienneté de la faculté
-
-- intent: demander_chiffres_fsbm
-  examples: |
-    - combien d'étudiants à la FSBM
-    - nombre d'[étudiants](chiffre_demande) à la fsbm
-    - combien y a-t-il d'[étudiants](chiffre_demande)
-    - quel est le nombre d'[étudiants](chiffre_demande)
-    - combien de [filières](chiffre_demande)
-    - nombre de [filières](chiffre_demande) proposées
-    - combien de [formations](chiffre_demande)
-    - nombre de [profs](chiffre_demande)
-    - combien d'[enseignants](chiffre_demande)
-    - nombre de [laboratoires](chiffre_demande)
-    - combien de [labos](chiffre_demande)
-    - quel âge a la FSBM
-    - [années d'existence](chiffre_demande)
-    - depuis quand existe la FSBM
-    - chiffres clés
-    - statistiques FSBM
-    - donne moi les chiffres
+    - taille de la fsbm
+    - quel est le nombre de [filières](chiffre_demande) proposées
 
 # ══════════════════════════════════════════════════════════════════
-# AFFIRM / DENY
+# AFFIRM
 # ══════════════════════════════════════════════════════════════════
 - intent: affirm
   examples: |
@@ -468,7 +467,20 @@ nlu:
     - correct
     - yes
     - ouais
+    - exactement
+    - avec plaisir
+    - vas-y
+    - c'est ça
+    - c'est bon
+    - ça me convient
+    - pourquoi pas
+    - bien entendu
+    - absolument
+    - tout à fait
 
+# ══════════════════════════════════════════════════════════════════
+# DENY
+# ══════════════════════════════════════════════════════════════════
 - intent: deny
   examples: |
     - non
@@ -479,10 +491,21 @@ nlu:
     - autre chose
     - non merci
     - no
+    - pas exactement
+    - mauvaise réponse
+    - incorrect
+    - c'est faux
+    - non je veux pas ça
+    - change de sujet
+    - ce n'est pas correct
+    - pas ça
+
+# ══════════════════════════════════════════════════════════════════
+# ANNULER
+# ══════════════════════════════════════════════════════════════════
 - intent: annuler
   examples: |
     - annuler
-    - cancel
     - stop
     - quitter
     - abandonner
@@ -496,3 +519,12 @@ nlu:
     - oublie ça
     - non je veux pas
     - pas maintenant
+    - cancel
+    - exit
+    - je me rétracte
+    - efface ma demande
+    - je change d'avis
+    - je ne veux plus faire cette demande
+    - annule ma demande de document
+    - laisse tomber
+    - je veux plus
